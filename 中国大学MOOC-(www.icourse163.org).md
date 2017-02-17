@@ -1,4 +1,4 @@
-# icourse163-dl
+# icourse163-dl.py
 Script for downloading download MOOCs (include Video,Subtitle and Text...) in icourse163.org.
 ## Instructions
 ### 1) Prepare Python3 and model
