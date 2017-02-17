@@ -1,16 +1,7 @@
 # icourse163-dl.py
 Script for downloading download MOOCs (include Video,Subtitle and Text...) in icourse163.org.
 ## Instructions
-### 1) Prepare Python3 and model
-* Download Python3 from it's website:[Python3](https://www.python.org/downloads/),and install it into PATH.
-* Install model [Request](http://docs.python-requests.org/zh_CN/latest/user/install.html#install) and [BeautifulSoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/index.zh.html#id5),You can use this command:
-```
-python -m pip install -i https://pypi.tuna.tsinghua.edu.cn/simple requests beautifulsoup4
-```
-
-* Also don't forget download this packet......
-
-### 2) Get key information from website and fill those to "icourse163-dl.py"
+### 1) Get key information from website and fill those to "icourse163-dl.py"
 * Open [icourse163.org](http://www.icourse163.org/home.htm),and login in with 163 email,NOT OAUTH.
 * Click in the course you want to download.and Open The 'Developer Tools'(In chrome,F12),turn to Network panel.Open Filter and choose "XHR".
 For example，
@@ -30,7 +21,7 @@ downloadSrt = True  # Download Chinese or English Srt (True or False)
 ```
 * Remember a "Session-Cookies" pair can be used for a long time until the service reply message:"not_auth" or "Session Error" ,Then you should change it into a new one.But in it's survival time,you can get another course only to change course url.(Even the course you didn't participate in,Just need the right key "tid")
 
-### 3) Run this script
+### 2) Run this script
 * just run it and you will get some file.
 ```
 dllink.txt : the video download link
@@ -40,12 +31,3 @@ some PDF or SRT(if exists and "downloadSrt = True")
 * Use Download tools (,for example IDM...) to download course video.
 * Use "ren.bat" to rename the downloaded video.
 * Sort those videos and documents logically
-
-## Test Environment
-* Python :`v3.5.2`
-* OS : `Windows 10` and `Chrome 55`
-* IDE : `PyCharm 2016.3.1`
-* Download tools :`IDM`
-
-## Met Problem
-* Issues Please~
